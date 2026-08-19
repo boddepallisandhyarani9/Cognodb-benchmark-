@@ -1,0 +1,110 @@
+[
+  {
+    "platform": "cognodb",
+    "concurrency": 1,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 53,
+    "failures": 0,
+    "queries_per_second": 2.6
+  },
+  {
+    "platform": "cognodb",
+    "concurrency": 10,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 544,
+    "failures": 0,
+    "queries_per_second": 27.2
+  },
+  {
+    "platform": "cognodb",
+    "concurrency": 40,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 1906,
+    "failures": 0,
+    "queries_per_second": 95.3
+  },
+  {
+    "platform": "auradb",
+    "concurrency": 1,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 118,
+    "failures": 0,
+    "queries_per_second": 5.9
+  },
+  {
+    "platform": "auradb",
+    "concurrency": 10,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 223,
+    "failures": 0,
+    "queries_per_second": 11.2
+  },
+  {
+    "platform": "auradb",
+    "concurrency": 40,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 240,
+    "failures": 0,
+    "queries_per_second": 12.0
+  },
+  {
+    "platform": "memgraph",
+    "concurrency": 1,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 66,
+    "failures": 0,
+    "queries_per_second": 3.3
+  },
+  {
+    "platform": "memgraph",
+    "concurrency": 10,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 655,
+    "failures": 0,
+    "queries_per_second": 32.8
+  },
+  {
+    "platform": "memgraph",
+    "concurrency": 40,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 4173,
+    "failures": 0,
+    "queries_per_second": 208.7
+  },
+  {
+    "platform": "arangodb",
+    "concurrency": 1,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 57,
+    "failures": 0,
+    "queries_per_second": 2.9
+  },
+  {
+    "platform": "arangodb",
+    "concurrency": 10,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 582,
+    "failures": 0,
+    "queries_per_second": 29.1
+  },
+  {
+    "platform": "arangodb",
+    "concurrency": 40,
+    "duration_seconds": 20,
+    "read_write_split": 0.8,
+    "successes": 2105,
+    "failures": 0,
+    "queries_per_second": 105.2
+  }
+]

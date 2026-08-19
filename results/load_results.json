@@ -1,0 +1,42 @@
+[
+  {
+    "platform": "auradb",
+    "node_count": 117076,
+    "edge_count": 200000,
+    "node_load_seconds": 914.826,
+    "edge_load_seconds": 1575.499,
+    "nodes_per_second": 128.0,
+    "relationships_per_second": 126.9,
+    "total_wall_clock_seconds": 2490.325
+  },
+  {
+    "platform": "arangodb",
+    "node_count": 117076,
+    "edge_count": 200000,
+    "node_load_seconds": 60.497,
+    "edge_load_seconds": 76.11,
+    "nodes_per_second": 1935.2,
+    "relationships_per_second": 2627.8,
+    "total_wall_clock_seconds": 136.607
+  },
+  {
+    "platform": "memgraph",
+    "node_count": 117076,
+    "edge_count": 200000,
+    "node_load_seconds": 5404.524,
+    "edge_load_seconds": 10174.515,
+    "nodes_per_second": 21.7,
+    "relationships_per_second": 19.7,
+    "total_wall_clock_seconds": 15579.04
+  },
+  {
+    "platform": "cognodb",
+    "node_count": 117076,
+    "edge_count": 200000,
+    "node_load_seconds": 96.262,
+    "edge_load_seconds": 158.72,
+    "nodes_per_second": 1216.2,
+    "relationships_per_second": 1260.1,
+    "total_wall_clock_seconds": 254.983
+  }
+]
